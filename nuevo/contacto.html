@@ -1,98 +1,124 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-AR">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contacto FOS | Cotización y asesoramiento para tu empresa</title>
-  <meta name="description" content="Contactá a FOS para solicitar cotización, consultar disponibilidad y recibir asesoramiento comercial para tus necesidades industriales." />
-  <meta name="keywords" content="contacto FOS, cotización, asesoramiento industrial, comprar tapones acero inoxidable" />
-  <meta name="robots" content="index,follow" />
-  <meta property="og:title" content="Contacto FOS | Cotización y asesoramiento para tu empresa" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contacto y cotizaciones | Tapones FOS, Santa Fe</title>
+  <meta name="description" content="Pedí cotización de tapones de block de acero inoxidable FOS. Teléfono 0342 455-0276, info@taponesfos.com.ar. Santa Fe, Argentina." />
+  <link rel="canonical" href="https://taponesfos.com.ar/contacto.html" />
+  <meta name="theme-color" content="#014f97" />
+  <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_AR" />
-  <meta property="og:site_name" content="FOS" />
-  <meta property="og:description" content="Solicitá cotización o asesoramiento con FOS para productos industriales y de mantenimiento." />
-  <meta property="og:image" content="assets/foto_contacto.jpg" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <meta property="og:site_name" content="Tapones FOS" />
+  <meta property="og:title" content="Contacto y cotizaciones | Tapones FOS, Santa Fe" />
+  <meta property="og:description" content="Pedí cotización de tapones de block de acero inoxidable FOS. Teléfono 0342 455-0276, info@taponesfos.com.ar. Santa Fe, Argentina." />
+  <meta property="og:url" content="https://taponesfos.com.ar/contacto.html" />
+  <meta property="og:image" content="https://taponesfos.com.ar/assets/foto_home.jpg" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="stylesheet" href="css/fos-site.css" />
+  <script type="speculationrules">
+  {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Saltar al contenido principal</a>
   <header class="site-header">
-    <nav class="container nav">
-      <a class="brand" href="index.html">FOS</a>
-      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+    <nav class="container nav" aria-label="Principal">
+      <a class="brand" href="index.html"><img src="assets/logo-fos.webp" alt="FOS, tapones de block" width="324" height="127" /></a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="siteNav">
         <span></span><span></span><span></span>
       </button>
       <div class="nav-links" id="siteNav">
         <a href="index.html">Inicio</a>
-        <a href="empresa.html">Empresa</a>
         <a href="productos.html">Productos</a>
-        <a href="contacto.html">Contacto</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="empresa.html">Empresa</a>
+        <a href="contacto.html" aria-current="page">Contacto</a>
       </div>
     </nav>
   </header>
 
-  <main id="mainContent" class="container">
-    <section class="hero hero-small hero-visual">
-      <div class="hero-copy">
-        <h1>Contactá a FOS</h1>
-        <p>Completá el formulario y te responderemos con información sobre productos, disponibilidad y asesoramiento comercial.</p>
+  <main id="mainContent">
+    <section class="page-head">
+      <div class="container">
+        <h1>Pedí tu cotización</h1>
+        <p>Decinos qué motor o código necesitás y la cantidad.</p>
       </div>
-      <img src="assets/foto_contacto.jpg" alt="Equipo comercial asesorando a un cliente" />
     </section>
 
-    <section class="card contact-form-card" id="contactFormCard">
-      <h2>Envíanos un mensaje</h2>
-      <p class="form-help">Completá los campos y te responderemos a la brevedad.</p>
-      <form id="contactForm" novalidate>
-        <div class="form-row">
-          <label for="name">Nombre <span aria-hidden="true">*</span></label>
-          <input id="name" name="name" type="text" autocomplete="given-name" required aria-required="true" />
-        </div>
-        <div class="form-row">
-          <label for="empresa">Empresa <span aria-hidden="true">*</span></label>
-          <input id="empresa" name="empresa" type="text" autocomplete="organization" required aria-required="true" />
-        </div>
-        <div class="form-row">
-          <label for="email">Correo electrónico <span aria-hidden="true">*</span></label>
-          <input id="email" name="email" type="email" autocomplete="email" required aria-required="true" />
-        </div>
-        <div class="form-row">
-          <label for="phone">Teléfono <span aria-hidden="true">*</span></label>
-          <input id="phone" name="phone" type="tel" autocomplete="tel" required aria-required="true" />
-        </div>
-        <div class="form-row">
-          <label for="message">Mensaje <span aria-hidden="true">*</span></label>
-          <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
-        </div>
-        <button class="btn btn-primary" id="submitButton" type="submit">Enviar</button>
-        <p id="submitSuccessMessage" class="success-message" aria-live="polite" hidden>Mensaje enviado correctamente.</p>
-        <p id="submitErrorMessage" class="error-message" aria-live="polite" hidden>Por favor, completá todos los campos obligatorios.</p>
-      </form>
+    <section class="section">
+      <div class="container contact-grid">
+        <form id="contactForm" method="post" novalidate>
+          <div class="field">
+            <label for="name">Nombre</label>
+            <input id="name" name="name" type="text" autocomplete="name" aria-describedby="nameError" required />
+            <p class="field-error" id="nameError" hidden></p>
+          </div>
+          <div class="field">
+            <label for="phone">Teléfono</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phoneError" />
+            <p class="field-error" id="phoneError" hidden></p>
+          </div>
+          <div class="field">
+            <label for="email">Correo electrónico</label>
+            <input id="email" name="email" type="email" autocomplete="email" aria-describedby="emailError" />
+            <p class="field-error" id="emailError" hidden></p>
+          </div>
+          <p class="hint">Con el teléfono o el correo alcanza.</p>
+          <div class="field">
+            <label for="company">Empresa o taller <span class="optional">(opcional)</span></label>
+            <input id="company" name="company" type="text" autocomplete="organization" aria-describedby="companyError" />
+            <p class="field-error" id="companyError" hidden></p>
+          </div>
+          <div class="field">
+            <label for="message">Qué necesitás</label>
+            <textarea id="message" name="message" rows="5" maxlength="4000" aria-describedby="messageError" required></textarea>
+            <p class="field-error" id="messageError" hidden></p>
+          </div>
+          <div class="trap" aria-hidden="true"><label for="website">No completar</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off" /></div>
+          <button class="btn btn-primary" id="submitButton" type="submit">Enviar consulta</button>
+          <p class="form-status" id="formStatus" role="status" tabindex="-1" hidden></p>
+          <noscript><p>Para usar el formulario necesitás activar JavaScript. También podés llamarnos o escribirnos por correo.</p></noscript>
+        </form>
+        <aside class="contact-data">
+          <h2>Contacto directo</h2>
+          <dl>
+            <div><dt>Teléfono</dt><dd><a href="tel:+543424550276">0342 455-0276</a></dd></div>
+            <div data-whatsapp-row hidden><dt>WhatsApp</dt><dd><a data-whatsapp href="contacto.html" hidden>Escribinos</a></dd></div>
+            <div><dt>Correo</dt><dd><a href="mailto:info@taponesfos.com.ar">info@taponesfos.com.ar</a></dd></div>
+            <div><dt>Dirección</dt><dd>Iturraspe 3812<br />Santa Fe, Argentina<br /><a href="https://www.google.com/maps/search/?api=1&amp;query=Iturraspe%203812%2C%20Santa%20Fe%2C%20Santa%20Fe%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar (Google Maps)</a></dd></div>
+          </dl>
+        </aside>
+      </div>
     </section>
-
-    <section class="grid">
-      <article class="card">
-        <h2>Datos de contacto</h2>
-        <ul>
-          <li>Iturraspe 3812</li>
-          <li>Santa Fe, Argentina</li>
-          <li>Tel/Fax: +54 342 455 0276</li>
-          <li>Email: info@taponesfos.com.ar</li>
-        </ul>
-      </article>
-      <article class="card">
-        <h2>¿Cómo podemos ayudarte?</h2>
-        <p>Podemos asesorarte sobre disponibilidad, productos, cotización y soluciones para tus necesidades industriales o de mantenimiento.</p>
-      </article>
+    <section class="map" aria-labelledby="mapTitle">
+      <div class="container">
+        <h2 id="mapTitle">Dónde estamos</h2>
+        <iframe src="https://www.google.com/maps?q=Iturraspe%203812%2C%20Santa%20Fe%2C%20Santa%20Fe%2C%20Argentina&amp;z=16&amp;hl=es&amp;output=embed" title="Mapa: Iturraspe 3812, Santa Fe" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>FOS ® · Tapones de acero inoxidable · info@taponesfos.com.ar · Tel: +54 342 455 0276</p>
+    <div class="container footer-grid">
+      <p><strong>FOS ®</strong><br />Tapones de block de acero inoxidable</p>
+      <p>
+        <a href="tel:+543424550276">0342 455-0276</a><br />
+        <a href="mailto:info@taponesfos.com.ar">info@taponesfos.com.ar</a><br />
+        <a data-whatsapp href="contacto.html" hidden>WhatsApp</a>
+      </p>
+      <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Iturraspe%203812%2C%20Santa%20Fe%2C%20Santa%20Fe%2C%20Argentina" target="_blank" rel="noopener">Iturraspe 3812<br />Santa Fe, Argentina</a><br /><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></p>
+    </div>
   </footer>
 
-  <script src="js/menu.js"></script>
+  <div class="contact-bar">
+    <a href="tel:+543424550276">Llamar</a>
+    <a data-whatsapp href="contacto.html" hidden>WhatsApp</a>
+    <a class="is-main" href="mailto:info@taponesfos.com.ar">Correo</a>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/site.js"></script>
   <script src="js/contact-form.js"></script>
 </body>
 </html>

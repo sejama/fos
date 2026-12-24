@@ -1,0 +1,15 @@
+# Direcciones del sitio anterior
+RedirectMatch 301 ^(.*)/informacion\.html?$ $1/preguntas-frecuentes.html
+RedirectMatch 301 ^(.*)/precios\.html?$ $1/catalogo.html
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  # Corto a propósito: los cambios de diseño se ven en una hora como máximo
+  ExpiresByType text/css "access plus 1 hour"
+  ExpiresByType text/javascript "access plus 1 hour"
+  ExpiresByType application/javascript "access plus 1 hour"
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+</IfModule>

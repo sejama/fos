@@ -1,0 +1,208 @@
+codigo,tipo,aplicacion,medida,material,marcas
+100,tacita,Fiat 1500 / 1600 / 125 / 128 / 1.4 / 1.6 / Duna 1.3 / 1.7 / R19,10 mm,Acero inoxidable AISI 304,Fiat|Renault
+101,tacita,Ford Falcon 4/7B / Sierra 1.6 / Indenor XD3,11 mm,Acero inoxidable AISI 304,Ford|Indenor
+137,tacita,Ford Fiesta,12 mm,Acero inoxidable AISI 304,Ford
+102,tacita,Fiat 128 / Duna,13 mm,Acero inoxidable AISI 304,Fiat
+103,tacita,Ford Falcon / Volkswagen,14 mm,Acero inoxidable AISI 304,Ford|Volkswagen
+104,tacita,Chevrolet / Dodge,15 mm,Acero inoxidable AISI 304,Chevrolet|Dodge
+131,tacita,Renault 6 / 12,"15,5 mm",Acero inoxidable AISI 304,Renault
+145,tacita,Fiat,16 mm,Acero inoxidable AISI 304,Fiat
+105,tacita,Tornado,"16,5 mm",Acero inoxidable AISI 304,Tornado
+106,tacita,Perkins,"17,5 mm",Acero inoxidable AISI 304,Perkins
+136,tacita,Citroën (cig.),"18,2 mm",Acero inoxidable AISI 304,Citroën
+139,tacita,Chevrolet,19 mm,Acero inoxidable AISI 304,Chevrolet
+107,tacita,Fiat 1600 / 125 / 128,"20,5 mm",Acero inoxidable AISI 304,Fiat
+141,tacita,Kia,21 mm,Acero inoxidable AISI 304,Kia
+108,tacita,Fiat 1500,"22,5 mm",Acero inoxidable AISI 304,Fiat
+109,tacita,Chevrolet Tornado / Volkswagen,"24,5 mm",Acero inoxidable AISI 304,Chevrolet|Volkswagen|Tornado
+147,tacita,Mercedes Benz,25 mm,Acero inoxidable AISI 304,Mercedes Benz
+110,tacita,Fiat 128 / U25 / Falcon,"25,4 mm",Acero inoxidable AISI 304,Fiat|Ford
+142,tacita,Peugeot 405 diésel,27 mm,Acero inoxidable AISI 304,Peugeot
+111,tacita,Fiat 750 / 1500 / 147 / 619 N1,28 mm,Acero inoxidable AISI 304,Fiat
+150,tacita,Rover 2.0,"28,6 mm",Acero inoxidable AISI 304,Rover
+112,tacita,Rastrojero,30 mm,Acero inoxidable AISI 304,Rastrojero
+113,tacita,Dodge / Fiat 1500 / 619 N1,"31,8 mm",Acero inoxidable AISI 304,Fiat|Dodge
+114,tacita,Rastrojero / Indenor / Perkins,32 mm,Acero inoxidable AISI 304,Rastrojero|Indenor|Perkins
+132,tacita,Chevette / Corsa / Vectra,34 mm,Acero inoxidable AISI 304,Chevrolet
+115,tacita,Ford / Rastrojero,35 mm,Acero inoxidable AISI 304,Ford|Rastrojero
+116,tacita,Fiat 1500 / 1600 / 147 / U25 / Rastrojero / Volkswagen,36 mm,Acero inoxidable AISI 304,Fiat|Volkswagen|Rastrojero
+133,tacita,Volkswagen 1.6 diésel,"36,6 mm",Acero inoxidable AISI 304,Volkswagen
+117,tacita,Bedford / Taunus / Sierra 1.6 / Perkins,"38,1 mm",Acero inoxidable AISI 304,Ford|Perkins|Bedford
+148,tacita,Ford Transit 2.5,"39,7 mm",Acero inoxidable AISI 304,Ford
+119,tacita,Fiat 125 / 128 / 133 / Duna,40 mm,Acero inoxidable AISI 304,Fiat
+120,tacita,Chevrolet / Dodge / IKA / Tornado / Valiant,"41,3 mm",Acero inoxidable AISI 304,Chevrolet|Dodge|Valiant|IKA|Tornado
+121,tacita,Chevrolet / Indenor / Rastrojero / Tornado,42 mm,Acero inoxidable AISI 304,Chevrolet|Tornado|Rastrojero|Indenor
+122,tacita,Dodge / Ford F100,"44,5 mm",Acero inoxidable AISI 304,Ford|Dodge
+146,tacita,Fiat 60R / 780,46 mm,Acero inoxidable AISI 304,Fiat
+124,tacita,Perkins / Peugeot 504,"47,2 mm",Acero inoxidable AISI 304,Peugeot|Perkins
+134,tacita,Ford Sierra,48 mm,Acero inoxidable AISI 304,Ford
+149,tacita,Ford Transit 2.5,"48,3 mm",Acero inoxidable AISI 304,Ford
+125,tacita,Bedford / Perkins,50 mm,Acero inoxidable AISI 304,Perkins|Bedford
+126,tacita,Chevrolet / Dodge,"50,8 mm",Acero inoxidable AISI 304,Chevrolet|Dodge
+127,tacita,Ford F100 / Falcon / Taunus,"52,5 mm",Acero inoxidable AISI 304,Ford
+128,tacita,Chevrolet,"53,3 mm",Acero inoxidable AISI 304,Chevrolet
+129,tacita,Dodge / Valiant,54 mm,Acero inoxidable AISI 304,Dodge|Valiant
+135,tacita,Ford Fiesta/Orion,"55,6 mm",Acero inoxidable AISI 304,Ford
+140,tacita,Cummins 4 cil. y 6 cil.,58 mm,Acero inoxidable AISI 304,Cummins
+138,tacita,Mercedes Benz,60 mm,Acero inoxidable AISI 304,Mercedes Benz
+143,tacita,Mercedes Benz,"62,1 mm",Acero inoxidable AISI 304,Mercedes Benz
+144,tacita,Fiat Iveco,63 mm,Acero inoxidable AISI 304,Fiat|Iveco
+301,expansion,Fiat 750 (cig.) / 1100 / 133,10 mm,Acero inoxidable AISI 304,Fiat
+302,expansion,Fiat 750 (cig.) / 1500 / 1600,12 mm,Acero inoxidable AISI 304,Fiat
+319,expansion,Fiat 600 / 133 / Duna 1.3,14 mm,Acero inoxidable AISI 304,Fiat
+303,expansion,Fiat 1100 / 750 / 1500 / 1600 / 125 / 128 / Peugeot,16 mm,Acero inoxidable AISI 304,Fiat|Peugeot
+304,expansion,Fiat 750 / 1500 / 1600,18 mm,Acero inoxidable AISI 304,Fiat
+305,expansion,Fiat 750 / 1500 / 1600,20 mm,Acero inoxidable AISI 304,Fiat
+306,expansion,Fiat M45 / 650 / Falcon / Chevrolet,"25,5 mm",Acero inoxidable AISI 304,Fiat|Ford|Chevrolet
+307,expansion,Fiat 1100 / 900 / Ford / Rastrojero,30 mm,Acero inoxidable AISI 304,Fiat|Ford|Rastrojero
+308,expansion,Fiat 700E / 800,"33,4 mm",Acero inoxidable AISI 304,Fiat
+309,expansion,Rastrojero,35 mm,Acero inoxidable AISI 304,Rastrojero
+310,expansion,Fiat 700E / 800 / 900 / IKA / Indenor,"38,1 mm",Acero inoxidable AISI 304,Fiat|IKA|Indenor
+311,expansion,Fiat 600 / 133 / Peugeot / Rastrojero / Renault,42 mm,Acero inoxidable AISI 304,Fiat|Renault|Peugeot|Rastrojero
+312,expansion,Tornado,"44,5 mm",Acero inoxidable AISI 304,Tornado
+313,expansion,Rastrojero / Fiat 1100,50 mm,Acero inoxidable AISI 304,Fiat|Rastrojero
+314,expansion,Chevrolet,"50,8 mm",Acero inoxidable AISI 304,Chevrolet
+315,expansion,Peugeot 404 / 504 / Indenor,52 mm,Acero inoxidable AISI 304,Peugeot|Indenor
+316,expansion,Fiat 1500 / 1600 / 700E / 800 / 60R,55 mm,Acero inoxidable AISI 304,Fiat
+320,expansion,Nissan / Thermo King,56 mm,Acero inoxidable AISI 304,Nissan|Thermo King
+317,expansion,Bedford / Perkins / Valiant,57 mm,Acero inoxidable AISI 304,Valiant|Perkins|Bedford
+318,expansion,Peugeot 404 / 504 / Indenor (tapa),60 mm,Acero inoxidable AISI 304,Peugeot|Indenor
+321,expansion,Cummins,70 mm,Acero inoxidable AISI 304,Cummins
+401,roscado,Indenor,"13 mm, paso 1,5",Bronce,Indenor
+402,roscado,Fiat,"14 mm, paso 1,5",Bronce,Fiat
+404,roscado,Chevrolet,"15 mm, paso 1,5",Bronce,Chevrolet
+405,roscado,Rastrojero,"16 mm, paso 1,5",Bronce,Rastrojero
+406,roscado,Indenor,"18 mm, paso 1,5",Bronce,Indenor
+407,roscado,Peugeot 504,"20 mm, paso 1,5",Bronce,Peugeot
+408,roscado,Peugeot 504,"22 mm, paso 1,5",Bronce,Peugeot
+409,roscado,Peugeot 504 / Rastrojero,"24 mm, paso 1,5",Bronce,Peugeot|Rastrojero
+414,roscado,Hanomag,"8 mm, paso 1,25",Hierro zincado,Hanomag
+410,roscado,IKA / Ford F100,"13,8 mm, 19 hilos",Hierro zincado,Ford|IKA
+411,roscado,Chevrolet / Dodge / Taunus,"16,7 mm, 19 hilos",Hierro zincado,Ford|Chevrolet|Dodge
+412,roscado,Bedford (cig.),"21 mm, 14 hilos",Hierro zincado,Bedford
+413,roscado,Fiat M45 / 650 / Rastrojero,"10 mm, paso 1,0",Hierro zincado,Fiat|Rastrojero
+501,roscado,"Scania serie 3, 4","28 mm, paso 1,5",A consultar,Scania
+502,roscado,"Scania serie 1, 2, 3, 4","37 mm, paso 1,5",A consultar,Scania
+503,roscado,"Scania serie 1, 2, 3, 4","44 mm, paso 1,5",A consultar,Scania
+601,macizo,Volkswagen,7 mm,Aluminio,Volkswagen
+602,macizo,Fiat / Di Tella,8 mm,Aluminio,Fiat|Siam Di Tella
+605,macizo,Fiat,10 mm,Aluminio,Fiat
+607,macizo,Fiat,13 mm,Aluminio,Fiat
+603,macizo,Volkswagen,14 mm,Aluminio,Volkswagen
+606,macizo,Renault,"15,5 mm",Aluminio,Renault
+604,macizo,Perkins,"17,5 mm",Aluminio,Perkins
+700,roscado,"Renault Trafic (todas), vena de aceite","27 mm, paso 1,5",A consultar,Renault
+191216,juego,Bedford 350,,Acero inoxidable,Bedford
+A191258,juego,Cummins 4 cil. tapa,,Acero inoxidable,Cummins
+C191258,juego,Cummins 6 BT (Zanello 460 C),,Acero inoxidable,Cummins
+D191258,juego,Cummins 6 CTA (Zanello 540),,Acero inoxidable,Cummins
+191258,juego,Cummins 4 BT (F-100),,Acero inoxidable,Cummins
+B191258,juego,Cummins 6 cil. tapa,,Acero inoxidable,Cummins
+191207,juego,Chevrolet 230-250,,Acero inoxidable,Chevrolet
+191217,juego,Chevrolet 4400 Apache,,Acero inoxidable,Chevrolet
+191250,juego,Chevrolet Corsa diésel,,Acero inoxidable,Chevrolet
+191249,juego,Chevrolet Corsa nafta,,Acero inoxidable,Chevrolet
+191251,juego,Chevrolet Chevette 1.4,,Acero inoxidable,Chevrolet
+191252,juego,Chevrolet Vectra 2000,,Acero inoxidable,Chevrolet
+191203,juego,Dodge 1500,,Acero inoxidable,Dodge
+191297,juego,Dodge Shadow block,,Acero inoxidable,Dodge
+191213,juego,Fiat 1500,,Acero inoxidable,Fiat
+191240,juego,Fiat 1600,,Acero inoxidable,Fiat
+191210,juego,Fiat 125,,Acero inoxidable,Fiat
+191212,juego,Fiat 128 1100-1300,,Acero inoxidable,Fiat
+191218,juego,Fiat 128 Europa,,Acero inoxidable,Fiat
+191241,juego,Fiat 133,,Acero inoxidable,Fiat
+191219,juego,Fiat 600-750,,Acero inoxidable,Fiat
+191220,juego,Fiat 619 N1,,Acero inoxidable,Fiat
+191291,juego,Fiat Ducato 1.9,,Acero inoxidable,Fiat
+191204,juego,Fiat Duna 1.3 diésel,,Acero inoxidable,Fiat
+191201,juego,Fiat Duna 1.7 diésel,,Acero inoxidable,Fiat
+191292,juego,Fiat Iveco,,Acero inoxidable,Fiat|Iveco
+B191263,juego,Fiat Iveco Ducato tapa,,Acero inoxidable,Fiat|Iveco
+A191263,juego,Fiat Iveco-Ducato block,,Acero inoxidable,Fiat|Iveco
+191293,juego,Fiat Regata 2000 cc,,Acero inoxidable,Fiat
+191211,juego,Fiat Palio/Siena/Duna 1.4-1.6,,Acero inoxidable,Fiat
+191224,juego,Fiat Tipo 1.4,,Acero inoxidable,Fiat
+191225,juego,Fiat Tipo 1.6,,Acero inoxidable,Fiat
+191243,juego,Fiat tractor 60R-780R,,Acero inoxidable,Fiat
+191221,juego,Fiat tractor 700-800E,,Acero inoxidable,Fiat
+191222,juego,Fiat tractor 900-CP3,,Acero inoxidable,Fiat
+191223,juego,Fiat tractor DA50-M45,,Acero inoxidable,Fiat
+191242,juego,Fiat tractor U25,,Acero inoxidable,Fiat
+191226,juego,Ford F100-F600,,Acero inoxidable,Ford
+191227,juego,Ford Falcon 4 B.,,Acero inoxidable,Ford
+A191227,juego,Ford Falcon 4 B. tapa,,Acero inoxidable,Ford
+191205,juego,Ford Falcon 7 B.,,Acero inoxidable,Ford
+A191205,juego,Ford Falcon 7 B. tapa,,Acero inoxidable,Ford
+191254,juego,Ford Fiesta/Orion diésel block,,Acero inoxidable,Ford
+191253,juego,Ford Fiesta/Orion diésel tapa,,Acero inoxidable,Ford
+191244,juego,Ford Sierra 1.6,,Acero inoxidable,Ford
+191206,juego,Ford Taunus 2000-2300,,Acero inoxidable,Ford
+191296,juego,Ford Transit 2.5,,Acero inoxidable,Ford
+191228,juego,IKA 4 cil.,,Acero inoxidable,IKA
+191208,juego,IKA 6 cil.,,Acero inoxidable,IKA
+191215,juego,Indenor 4-6 cil.,,Acero inoxidable,Indenor
+A191215,juego,Indenor 4-6 cil. tapa,,Acero inoxidable,Indenor
+191209,juego,Indenor XD2,,Acero inoxidable,Indenor
+191229,juego,Indenor XD3,,Acero inoxidable,Indenor
+191295,juego,Laydon 110 HP,,Acero inoxidable,Laydon
+191290,juego,Maxion HSD 2.5,,Acero inoxidable,Maxion
+A191260,juego,Mercedes Benz 1633 block,,Acero inoxidable,Mercedes Benz
+B191260,juego,Mercedes Benz 1633 tapa,,Acero inoxidable,Mercedes Benz
+A191261,juego,Mercedes Benz 1938 block,,Acero inoxidable,Mercedes Benz
+B191261,juego,Mercedes Benz 1938 tapa,,Acero inoxidable,Mercedes Benz
+B191262,juego,Mercedes Benz Sprinter block,,Acero inoxidable,Mercedes Benz
+A191262,juego,Mercedes Benz Sprinter tapa,,Acero inoxidable,Mercedes Benz
+191255,juego,Mercedes Benz (todos),,Acero inoxidable,Mercedes Benz
+191289,juego,Mitsubishi,,Acero inoxidable,Mitsubishi
+191256,juego,MWM diésel 4 cil.,,Acero inoxidable,MWM
+191257,juego,MWM diésel 6 cil.,,Acero inoxidable,MWM
+191286,juego,Nissan ED-30/ED-33,,Acero inoxidable,Nissan
+191287,juego,Nissan LD-20,,Acero inoxidable,Nissan
+191288,juego,Nissan LD-28,,Acero inoxidable,Nissan
+191214,juego,Nissan OHC 6 cil.,,Acero inoxidable,Nissan
+191285,juego,Opel K180,,Acero inoxidable,Opel
+191202,juego,Perkins 4-203,,Acero inoxidable,Perkins
+191230,juego,Perkins 6-305,,Acero inoxidable,Perkins
+191231,juego,Perkins 6-354,,Acero inoxidable,Perkins
+A191232,juego,Perkins 6-354 turbo tapa,,Acero inoxidable,Perkins
+191232,juego,Perkins 6-354 turbo,,Acero inoxidable,Perkins
+191284,juego,Peugeot 106 diésel,,Acero inoxidable,Peugeot
+191281,juego,Peugeot 106 nafta,,Acero inoxidable,Peugeot
+191280,juego,Peugeot 206 nafta/diésel,,Acero inoxidable,Peugeot
+A191282,juego,Peugeot 403-404 (20-47),,Acero inoxidable,Peugeot
+191282,juego,"Peugeot 403-404 (20-44,5)",,Acero inoxidable,Peugeot
+191259,juego,Peugeot 405 diésel,,Acero inoxidable,Peugeot
+191233,juego,Peugeot 504 (20),,Acero inoxidable,Peugeot
+191234,juego,Peugeot 504 (22),,Acero inoxidable,Peugeot
+191235,juego,Peugeot 504 (24),,Acero inoxidable,Peugeot
+191294,juego,Peugeot 504 tapa,,Acero inoxidable,Peugeot
+191279,juego,Peugeot Boxer 1.9 TD,,Acero inoxidable,Peugeot
+191278,juego,Peugeot Boxer 2.5 D/DT,,Acero inoxidable,Peugeot
+191283,juego,Peugeot XUD7 405-306-205,,Acero inoxidable,Peugeot
+191247,juego,Rastrojero 42 HP,,Acero inoxidable,Rastrojero
+191248,juego,Rastrojero 52 HP,,Acero inoxidable,Rastrojero
+191245,juego,Renault 6 y 12,,Acero inoxidable,Renault
+191271,juego,Renault 12 1.4,,Acero inoxidable,Renault
+191275,juego,Renault 18 2000,,Acero inoxidable,Renault
+191276,juego,Renault 18 TD/21D,,Acero inoxidable,Renault
+191236,juego,Renault 19 1.7-1.8-1.9,,Acero inoxidable,Renault
+191272,juego,Renault Clio 1.6,,Acero inoxidable,Renault
+191277,juego,Renault Clio/Mégane 1.9D-2.0,,Acero inoxidable,Renault
+191298,juego,Renault K9K diésel 1.5 block,,Acero inoxidable,Renault
+191273,juego,Renault Mégane 1.6,,Acero inoxidable,Renault
+191274,juego,Renault Twingo 1.1,,Acero inoxidable,Renault
+A191264,juego,Scania 111-112-113-114 block,,Acero inoxidable,Scania
+B191264,juego,Scania 111-112-113-114 tapa,,Acero inoxidable,Scania
+A191266,juego,Scania 11L114 block,,Acero inoxidable,Scania
+B191266,juego,Scania 11L114 tapa,,Acero inoxidable,Scania
+A191265,juego,Scania 210-250-260-310 block,,Acero inoxidable,Scania
+B191265,juego,Scania 210-250-260-310 tapa,,Acero inoxidable,Scania
+191246,juego,Tornado 4 B. y 7 B.,,Acero inoxidable,Tornado
+191268,juego,Toyota 1C/2C,,Acero inoxidable,Toyota
+191267,juego,Toyota Hilux,,Acero inoxidable,Toyota
+191237,juego,Valiant,,Acero inoxidable,Valiant
+191238,juego,Volkswagen 1.6-1.8,,Acero inoxidable,Volkswagen
+191239,juego,Volkswagen diésel,,Acero inoxidable,Volkswagen
+191269,juego,Volvo Pancake,,Acero inoxidable,Volvo
+191270,juego,Volvo Titan,,Acero inoxidable,Volvo

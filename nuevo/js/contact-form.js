@@ -1,177 +1,92 @@
-const form = document.getElementById('contactForm');
-const submitButton = document.getElementById('submitButton');
-const successMessage = document.getElementById('submitSuccessMessage');
-const errorMessage = document.getElementById('submitErrorMessage');
+(() => {
+  const form = document.getElementById('contactForm');
+  const button = document.getElementById('submitButton');
+  const status = document.getElementById('formStatus');
+  const names = ['name', 'phone', 'email', 'company', 'message'];
+  const field = (name) => form.elements.namedItem(name);
+  const value = (name) => field(name).value.trim();
 
-if (form) {
-  const fields = form.querySelectorAll('input, textarea');
+  const DIRECT_CONTACT = 'Llamanos al 0342 455-0276 o escribinos a info@taponesfos.com.ar.';
 
-  const setMessageVisibility = (messageElement, visible) => {
-    if (!messageElement) return;
+  const setError = (name, message) => {
+    const error = document.getElementById(`${name}Error`);
+    error.textContent = message || '';
+    error.hidden = !message;
+    field(name).setAttribute('aria-invalid', String(Boolean(message)));
+  };
 
-    if (visible) {
-      messageElement.removeAttribute('hidden');
-    } else {
-      messageElement.setAttribute('hidden', '');
+  const validate = () => {
+    const errors = {};
+    if (!value('name')) errors.name = 'Ingresá tu nombre.';
+    if (!value('message')) errors.message = 'Contanos qué necesitás.';
+    if (!value('phone') && !value('email')) {
+      errors.phone = 'Dejanos un teléfono o un correo para responderte.';
     }
-  };
-
-  const resetMessages = () => {
-    setMessageVisibility(successMessage, false);
-    setMessageVisibility(errorMessage, false);
-  };
-
-  const setFieldState = (field, isValid) => {
-    field.classList.toggle('is-invalid', !isValid);
-    field.setAttribute('aria-invalid', isValid ? 'false' : 'true');
-  };
-
-  const validateForm = () => {
-    let isValid = true;
-
-    fields.forEach((field) => {
-      const value = field.value.trim();
-      const isFilled = value.length > 0;
-
-      if (!isFilled) {
-        setFieldState(field, false);
-        isValid = false;
-        return;
-      }
-
-      if (field.type === 'email') {
-        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-        const validEmail = emailRegex.test(value);
-        setFieldState(field, validEmail);
-        if (!validEmail) {
-          isValid = false;
-        }
-        return;
-      }
-
-      setFieldState(field, true);
-    });
-
-    submitButton.disabled = !isValid;
-    return isValid;
-  };
-
-  const escapeHtml = (value) => String(value)
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
-
-  const formatValidationErrors = (errors) => {
-    if (!errors || typeof errors !== 'object') {
-      return '';
+    if (value('phone') && !/^[0-9+()\-/. ]{6,30}$/.test(value('phone'))) {
+      errors.phone = 'Revisá el teléfono: usá solo números.';
     }
-
-    const fieldLabels = {
-      to: 'destinatario',
-      subject: 'asunto',
-      body: 'mensaje',
-      from: 'remitente',
-      replyTo: 'respuesta',
-      cc: 'CC',
-      bcc: 'BCC',
-      isHtml: 'formato'
-    };
-
-    return Object.entries(errors)
-      .map(([field, message]) => {
-        const normalizedField = field.replace(/[\[\]]/g, '');
-        const label = fieldLabels[normalizedField] || normalizedField;
-        return `${escapeHtml(label)}: ${escapeHtml(message)}`;
-      })
-      .join('<br>');
+    if (value('email') && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value('email'))) {
+      errors.email = 'Revisá el correo: parece incompleto.';
+    }
+    return errors;
   };
 
-  fields.forEach((field) => {
-    field.addEventListener('input', validateForm);
-    field.addEventListener('blur', validateForm);
-  });
+  const showErrors = (errors) => {
+    names.forEach((name) => setError(name, errors[name]));
+    const first = names.find((name) => errors[name]);
+    if (first) field(first).focus();
+    return Boolean(first);
+  };
 
-  validateForm();
+  const showStatus = (message, isError) => {
+    status.textContent = message;
+    status.classList.toggle('is-error', isError);
+    status.hidden = false;
+  };
+
+  // Llega completo desde "Cotizar" en el catálogo
+  const product = new URLSearchParams(window.location.search).get('producto');
+  if (product) field('message').value = `Quiero cotizar: ${product.slice(0, 300)}\nCantidad: `;
+
+  // Al corregir un campo se quita su aviso; nunca se marca antes de enviar
+  names.forEach((name) => field(name).addEventListener('input', () => {
+    setError(name, '');
+    if (name === 'email') setError('phone', '');
+  }));
 
   form.addEventListener('submit', async (event) => {
     event.preventDefault();
-    resetMessages();
+    status.hidden = true;
+    if (showErrors(validate())) return;
 
-    if (!validateForm()) {
-      setMessageVisibility(errorMessage, true);
-      errorMessage.textContent = 'Completá todos los campos obligatorios y corregí el correo electrónico.';
-      const firstInvalid = form.querySelector('.is-invalid');
-      if (firstInvalid) {
-        firstInvalid.focus();
-      }
+    const { apiBaseUrl } = window.FOS_CONFIG;
+    if (!apiBaseUrl) {
+      showStatus(`El formulario no está disponible por ahora. ${DIRECT_CONTACT}`, true);
       return;
     }
 
-    submitButton.disabled = true;
-    submitButton.textContent = 'Enviando...';
-
-    const name = document.getElementById('name').value.trim();
-    const empresa = document.getElementById('empresa').value.trim();
-    const email = document.getElementById('email').value.trim();
-    const phone = document.getElementById('phone').value.trim();
-    const message = document.getElementById('message').value.trim();
-
-    const emailBody = `
-      <h2>Nuevo mensaje de contacto desde el sitio web</h2>
-      <p><strong>Nombre:</strong> ${name}</p>
-      <p><strong>Empresa:</strong> ${empresa}</p>
-      <p><strong>Email:</strong> ${email}</p>
-      <p><strong>Teléfono:</strong> ${phone}</p>
-      <p><strong>Mensaje:</strong></p>
-      <p>${message.replace(/\n/g, '<br>')}</p>
-    `;
-
+    button.disabled = true;
+    button.textContent = 'Enviando...';
     try {
-      const response = await fetch('http://localhost:8080/backend/public/api/email/send', {
+      const response = await fetch(`${apiBaseUrl}/api/contact`, {
         method: 'POST',
-        headers: {
-          Accept: 'application/json',
-          'Content-Type': 'application/json'
-        },
-        body: JSON.stringify({
-          to: 'contacto@taponesfos.com',
-          subject: `Mensaje de contacto de ${name} - ${empresa}`,
-          body: emailBody,
-          from: email,
-          isHtml: true
-        })
+        headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
+        body: JSON.stringify(Object.fromEntries(new FormData(form))),
       });
-
-      let responseData = null;
-      try {
-        responseData = await response.json();
-      } catch (_) {
-        // El endpoint puede no responder con JSON válido.
-      }
+      const result = await response.json().catch(() => ({}));
 
       if (response.ok) {
-        setMessageVisibility(successMessage, true);
         form.reset();
-        fields.forEach((field) => setFieldState(field, true));
-        validateForm();
-      } else {
-        const apiMessage = responseData?.message || responseData?.error;
-        const fieldErrors = formatValidationErrors(responseData?.errors);
-
-        setMessageVisibility(errorMessage, true);
-        errorMessage.innerHTML = fieldErrors
-          ? `Error al enviar:<br>${fieldErrors}`
-          : (apiMessage ? `Error al enviar: ${escapeHtml(apiMessage)}` : 'Error al enviar el mensaje. Inténtalo de nuevo.');
+        showStatus('Recibimos tu consulta. Te vamos a responder por el medio que nos dejaste.', false);
+        status.focus();
+      } else if (response.status !== 422 || !showErrors(result.errors || {})) {
+        showStatus(`${result.message || 'No pudimos enviar el mensaje.'} ${DIRECT_CONTACT}`, true);
       }
     } catch (error) {
-      console.error('Error al enviar el email:', error);
-      setMessageVisibility(errorMessage, true);
-      errorMessage.textContent = 'No se pudo completar el envío. Intentá nuevamente.';
+      showStatus(`No pudimos enviar el mensaje. ${DIRECT_CONTACT}`, true);
     } finally {
-      submitButton.disabled = false;
-      submitButton.textContent = 'Enviar';
+      button.disabled = false;
+      button.textContent = 'Enviar consulta';
     }
   });
-}
+})();
